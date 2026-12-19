@@ -9,7 +9,7 @@
 ## Featured projects
 
 - **[Iris Platform](https://github.com/dalbertt/iris_platform)**: multi-tenant SaaS that gives each service business an AI assistant that checks live availability, books appointments and notifies the team. FastAPI · PostgreSQL · Redis · ChromaDB · OpenAI tool calling · SSE · Docker. CI-tested.
-- **[odoo-consultant](https://github.com/dalbertt/odoo-consultant)**: LangChain Deep Agent inside Odoo 19 that answers Purchase and Accounting questions by reading Odoo's source code, with read-only, sandboxed tools whose limits are proved by tests.
+- **[odoo_consultant](https://github.com/dalbertt/odoo_consultant)**: LangChain Deep Agent inside Odoo 19 that answers Purchase and Accounting questions by reading Odoo's source code, with read-only, sandboxed tools whose limits are proved by tests.
 
 ## Stack
 
